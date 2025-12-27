@@ -1,0 +1,5 @@
+{
+  "name": "Portfolio Web App",
+  "description": "A personal portfolio website themed like a macOS desktop with functional windows, dock, and an AI assistant.",
+  "requestFramePermissions": []
+}
